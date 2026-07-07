@@ -1,16 +1,18 @@
-## Hi there 👋
+# Dmitriy Busygin
+## About
+Python / C++ Developer with experience and interest in various profiles
+- Python Backend Development (FastAPI, SQLAlchemy, Alembic, pytest, Aiogram)
+- DevOps (Linux, Docker, Docker Compose, Nginx, PostgreSQL, Github Actions, Yandex Cloud)
+- Machine Learning & Data Analysis (Pandas, Numpy, Matplotlib, scipy, seaborn, Scikit-learn, PyTorch, NLTK, pymorphy3)
+- C++ System Programming
+- Mathematics
 
-<!--
-**DrPepper18/DrPepper18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My Current Projects
+### [Nighdee](https://github.com/DrPepper18/Nighdee)
+Web-service for searching and gathering groups or parties when you are bored and alone. Try here: [nighdee.ru](https://nighdee.ru)
+### [Teen's Rise](https://github.com/DrPepper18/Teens-Rise)
+ASCII-styled RPG game on C++. Right now I'm working on the engine itself
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contacts
+- Telegram (personal): [@somebodyyes](https://t.me/somebodyyes)
+- Telegram (commercial): [@dmitriybusygin](https://t.me/dmitriybusygin)
